@@ -12,6 +12,8 @@ This is an analysis of a public dataset. It is not the internal data of any
 company, and the figures below describe that dataset, not any employer's
 results.
 
+![Retail sales dashboard](dashboard/retail_sales_dashboard.png)
+
 ## The questions
 
 1. How does revenue move across the two years, and where are the peaks?
